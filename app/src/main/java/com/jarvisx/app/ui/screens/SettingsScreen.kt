@@ -59,7 +59,7 @@ fun SettingsScreen(vm: MainViewModel) {
         GlowCard(Modifier.fillMaxWidth()) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("AI mode", color = Color.White)
-                ModeSelector(vm.mode) { vm.setMode(it) }
+                ModeSelector(vm.mode) { vm.changeMode(it) }
                 OutlinedTextField(
                     value = url, onValueChange = { url = it; s.backendUrl = it },
                     label = { Text("Backend URL (https://…)", color = TextDim) },

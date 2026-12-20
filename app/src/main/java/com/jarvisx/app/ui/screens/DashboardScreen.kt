@@ -55,7 +55,7 @@ fun DashboardScreen(vm: MainViewModel, onGo: (String) -> Unit) {
         Spacer(Modifier.height(12.dp))
         AiOrb(Modifier.size(200.dp).clickable { onGo("voice") })
         Spacer(Modifier.height(12.dp))
-        ModeSelector(vm.mode) { vm.setMode(it) }
+        ModeSelector(vm.mode) { vm.changeMode(it) }
         Text(
             if (vm.mode == "online") "Online mode needs your backend URL (Settings)"
             else "Offline mode: basic replies only",

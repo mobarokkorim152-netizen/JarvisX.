@@ -29,7 +29,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (settings.saveHistory) messages.addAll(db.all())
     }
 
-    fun setMode(m: String) {
+    fun changeMode(m: String) {
         mode = m
         settings.mode = m
     }
